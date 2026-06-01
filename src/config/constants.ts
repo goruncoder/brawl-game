@@ -1,0 +1,15 @@
+export const GAME_WIDTH = 480;
+export const GAME_HEIGHT = 270;
+export const BG_COLOR = 0x1a1a2e;
+export const FLOOR_Y = 220;
+export const GRAVITY = 980;
+export const ROUND_TIME = 99;
+export const ROUNDS_TO_WIN = 2;
+export const STAGE_LEFT = 20;
+export const STAGE_RIGHT = GAME_WIDTH - 20;
+export const PUSHBACK = 60;
+export const BLOCK_PUSHBACK = 80;
+export const HITSTUN_BASE = 12;
+export const BLOCKSTUN_BASE = 8;
+export const INPUT_BUFFER_FRAMES = 6;
+export const COMBO_WINDOW = 10;
